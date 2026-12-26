@@ -20,7 +20,7 @@ requests = "2.34.2"
 pillow = "12.3.0"
 
 [tool.poetry.group.dev.dependencies]
-json-schema-for-humans = "1.5.1"
+json-schema-for-humans = "2.1.2"
 pytest = "9.2.0"
 boto3 = "1.45.8"
 

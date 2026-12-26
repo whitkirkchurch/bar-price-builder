@@ -748,21 +748,21 @@ files = [
 
 [[package]]
 name = "json-schema-for-humans"
-version = "1.5.1"
+version = "2.1.2"
 description = "Generate static HTML documentation from JSON schemas"
 optional = false
-python-versions = "<4.0,>=3.9"
+python-versions = "<4.0,>=3.10"
 groups = ["dev"]
 files = [
-    {file = "json_schema_for_humans-1.5.1-py3-none-any.whl", hash = "sha256:6b5bb65c8ccfb46219352f3da32312c9d904c08790bb96f43f109338c2141478"},
-    {file = "json_schema_for_humans-1.5.1.tar.gz", hash = "sha256:a43023f6c1b99f8e75126cc824c22992d8f55e941060aa3fddfc7c38de3cb973"},
+    {file = "json_schema_for_humans-2.1.2-py3-none-any.whl", hash = "sha256:8aee2a7b9f53bd4524debcfa20d41b425e88fd0394db0ab831e0537a1f9f38fc"},
+    {file = "json_schema_for_humans-2.1.2.tar.gz", hash = "sha256:e09176c83d311b300584b6ac04ebf2f16daf756e0e3f0692fddd1c95e261fbc2"},
 ]
 
 [package.dependencies]
 click = ">=8.0.1,<9.0.0"
 dataclasses-json = ">=0.6.7,<0.7.0"
 Jinja2 = ">3"
-markdown2 = ">=2.5.0,<3.0.0"
+markdown2 = "2.5.6"
 Pygments = ">=2.18.0,<3.0.0"
 pytz = "*"
 PyYAML = ">=6.0.2,<7.0.0"
@@ -1528,4 +1528,4 @@ test = ["pytest"]
 [metadata]
 lock-version = "2.1"
 python-versions = "==3.13.14"
-content-hash = "245f747f1da6908a699d1fd077522ac635d69f4440a4226a0717b99d5403a177"
+content-hash = "cb40276b95792a99f2ff3dcd1fb738ffe9972da6934b2521c87228d8dd041125"
